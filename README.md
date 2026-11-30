@@ -14,12 +14,12 @@ x install snow-cli
 
 ## Code insight
 
-Total: **224,355** lines of code across **777** files in the top 5 languages.
+Total: **224,899** lines of code across **781** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 141,120 | 15,824 | 14,737 | 578 |
-| Tsx | 48,531 | 2,393 | 4,420 | 132 |
+| TypeScript | 141,241 | 15,863 | 14,761 | 581 |
+| Tsx | 48,954 | 2,460 | 4,494 | 133 |
 | Json | 21,411 | 0 | 22 | 12 |
 | JavaScript | 6,277 | 315 | 515 | 21 |
 | Kotlin | 4,461 | 287 | 666 | 34 |
@@ -31,27 +31,41 @@ Total: **224,355** lines of code across **777** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.9.19` (2026-11-27)
-- **Last commit**: 2026-11-28
+- **Latest**: `v0.9.20` (2026-11-30)
+- **Last commit**: 2026-11-30
 
 ## Popularity
 
-- **Stars**: 1,071 · **Forks**: 84 · **Open issues**: 125 · **Contributors**: 23
+- **Stars**: 1,072 · **Forks**: 84 · **Open issues**: 125 · **Contributors**: 23
 
 ## Totals (cumulative)
 
-- **Releases**: 201 · **Merged PRs**: 98 · **Open PRs**: 0 · **Closed issues**: 116 · **Open issues**: 9 · **Commits**: 1337
+- **Releases**: 202 · **Merged PRs**: 98 · **Open PRs**: 0 · **Closed issues**: 116 · **Open issues**: 9 · **Commits**: 1339
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 7 | 1 | 0 | 0 | 3 | 19 |
-| last60d | 2026-09-30 | 25 | 17 | 0 | 19 | 3 | 89 |
-| 90d | 2026-08-31 | 29 | 17 | 0 | 20 | 3 | 104 |
-| last180d | 2026-06-02 | 70 | 34 | 0 | 41 | 4 | 284 |
-| 360d | 2025-12-04 | 100 | 82 | 0 | 98 | 4 | 934 |
-| last720d | 2024-12-09 | 100 | 98 | 0 | 116 | 9 | 1337 |
+| 30d | 2026-10-31 | 8 | 1 | 0 | 0 | 3 | 21 |
+| last60d | 2026-10-01 | 26 | 17 | 0 | 19 | 3 | 91 |
+| 90d | 2026-09-01 | 30 | 17 | 0 | 20 | 3 | 106 |
+| last180d | 2026-06-03 | 70 | 34 | 0 | 38 | 4 | 286 |
+| 360d | 2025-12-05 | 100 | 81 | 0 | 98 | 4 | 936 |
+| last720d | 2024-12-10 | 100 | 98 | 0 | 116 | 9 | 1339 |
+
+## Distribution status
+
+Reported by **53** distros on [repology.org](https://repology.org/project/snow-cli). **12** are ✅ on the latest upstream release, **40** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.4.4` | ⚠️ outdated |
+| Debian 14 | `0.4.4` | ⚠️ outdated |
+| Debian 13 | `0.4.4` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.4.4` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.4.4` | ⚠️ outdated |
+| Homebrew | `20130616` | ✅ latest |
+| Nix unstable | `20130616` | ✅ latest |
 
 ## Improve this data
 
@@ -62,4 +76,4 @@ Install metadata for snow-cli lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T06:54:08Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T07:40:20Z._

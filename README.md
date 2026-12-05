@@ -36,7 +36,7 @@ Total: **224,899** lines of code across **781** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,071 · **Forks**: 85 · **Open issues**: 125 · **Contributors**: 23
+- **Stars**: 1,072 · **Forks**: 85 · **Open issues**: 125 · **Contributors**: 23
 
 ## Totals (cumulative)
 
@@ -46,26 +46,12 @@ Total: **224,899** lines of code across **781** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 7 | 0 | 1 | 0 | 1 | 21 |
-| last60d | 2026-10-05 | 24 | 16 | 1 | 19 | 3 | 91 |
-| 90d | 2026-09-05 | 30 | 17 | 1 | 20 | 3 | 106 |
-| last180d | 2026-06-07 | 66 | 33 | 1 | 38 | 4 | 286 |
-| 360d | 2025-12-09 | 100 | 74 | 1 | 95 | 4 | 936 |
-| last720d | 2024-12-14 | 100 | 98 | 1 | 116 | 9 | 1339 |
-
-## Distribution status
-
-Reported by **54** distros on [repology.org](https://repology.org/project/snow-cli). **13** are ✅ on the latest upstream release, **40** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.4.4` | ⚠️ outdated |
-| Debian 14 | `0.4.4` | ⚠️ outdated |
-| Debian 13 | `0.4.4` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.4.4` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.4.4` | ⚠️ outdated |
-| Homebrew | `20130616` | ✅ latest |
-| Nix unstable | `20130616` | ✅ latest |
+| 30d | 2026-11-05 | 7 | 0 | 1 | 0 | 1 | 21 |
+| last60d | 2026-10-06 | 24 | 16 | 1 | 19 | 3 | 91 |
+| 90d | 2026-09-06 | 30 | 17 | 1 | 20 | 3 | 106 |
+| last180d | 2026-06-08 | 66 | 33 | 1 | 38 | 4 | 286 |
+| 360d | 2025-12-10 | 100 | 72 | 1 | 95 | 4 | 936 |
+| last720d | 2024-12-15 | 100 | 98 | 1 | 116 | 9 | 1339 |
 
 ## Improve this data
 
@@ -76,4 +62,4 @@ Install metadata for snow-cli lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T00:45:59Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:10:56Z._

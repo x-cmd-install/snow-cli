@@ -1,5 +1,111 @@
-- repo: debian_14
-  subrepo: forky/main
+- repo: parrot
+  subrepo: parrot/main
+  srcname: snow
+  binnames:
+    - r-cran-snow
+  visiblename: snow
+  version: 0.4.4
+  origversion: 1:0.4.4-2
+  status: outdated
+  maintainers:
+    - edd@debian.org
+  categories:
+    - gnu-r
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: snow
+  binnames:
+    - r-cran-snow
+  visiblename: snow
+  version: 0.4.4
+  origversion: 1:0.4.4-2
+  status: outdated
+  maintainers:
+    - edd@debian.org
+  categories:
+    - gnu-r
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: snow
+  binnames:
+    - r-cran-snow
+  visiblename: snow
+  version: 0.4.4
+  origversion: 1:0.4.4-2
+  status: outdated
+  maintainers:
+    - edd@debian.org
+  categories:
+    - gnu-r
+- repo: raspbian_stable
+  subrepo: main
+  srcname: snow
+  binnames:
+    - r-cran-snow
+  visiblename: snow
+  version: 0.4.4
+  origversion: 1:0.4.4-2
+  status: outdated
+  maintainers:
+    - edd@debian.org
+  categories:
+    - gnu-r
+- repo: raspbian_testing
+  subrepo: main
+  srcname: snow
+  binnames:
+    - r-cran-snow
+  visiblename: snow
+  version: 0.4.4
+  origversion: 1:0.4.4-2
+  status: outdated
+  maintainers:
+    - edd@debian.org
+  categories:
+    - gnu-r
+- repo: ubuntu_14_04
+  subrepo: trusty/universe
+  srcname: snow
+  binnames:
+    - r-cran-snow
+  visiblename: snow
+  version: 0.3.13
+  origversion: 1:0.3.13-1
+  status: outdated
+  maintainers:
+    - edd@debian.org
+  categories:
+    - universe/math
+- repo: opensuse_emulators_tumbleweed
+  srcname: snow
+  binnames:
+    - snow
+    - snow-debuginfo
+    - snow-debugsource
+  visiblename: snow
+  version: 1.6.0
+  origversion: 1.6.0+20261202_9c385a4b-1.2
+  status: outdated
+  summary: Classic Macintosh emulator
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: pardus_21
+  subrepo: main
+  srcname: snow
+  binnames:
+    - r-cran-snow
+  visiblename: snow
+  version: 0.4.3
+  origversion: 1:0.4.3-2
+  status: outdated
+  maintainers:
+    - edd@debian.org
+  categories:
+    - gnu-r
+- repo: parrot
+  subrepo: parrot-updates/main
   srcname: snow
   binnames:
     - r-cran-snow
@@ -95,6 +201,19 @@
     - gnu-r
 - repo: debian_13
   subrepo: trixie/main
+  srcname: snow
+  binnames:
+    - r-cran-snow
+  visiblename: snow
+  version: 0.4.4
+  origversion: 1:0.4.4-2
+  status: outdated
+  maintainers:
+    - edd@debian.org
+  categories:
+    - gnu-r
+- repo: debian_14
+  subrepo: forky/main
   srcname: snow
   binnames:
     - r-cran-snow
@@ -255,60 +374,6 @@
     - bensiraphob@gmail.com
   licenses:
     - Apache-2.0
-- repo: opensuse_emulators_tumbleweed
-  srcname: snow
-  binnames:
-    - snow
-    - snow-debuginfo
-    - snow-debugsource
-  visiblename: snow
-  version: 1.6.0
-  origversion: 1.6.0+20261123_13380a63-1.1
-  status: outdated
-  summary: Classic Macintosh emulator
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: pardus_21
-  subrepo: main
-  srcname: snow
-  binnames:
-    - r-cran-snow
-  visiblename: snow
-  version: 0.4.3
-  origversion: 1:0.4.3-2
-  status: outdated
-  maintainers:
-    - edd@debian.org
-  categories:
-    - gnu-r
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: snow
-  binnames:
-    - r-cran-snow
-  visiblename: snow
-  version: 0.4.4
-  origversion: 1:0.4.4-2
-  status: outdated
-  maintainers:
-    - edd@debian.org
-  categories:
-    - gnu-r
-- repo: parrot
-  subrepo: parrot/main
-  srcname: snow
-  binnames:
-    - r-cran-snow
-  visiblename: snow
-  version: 0.4.4
-  origversion: 1:0.4.4-2
-  status: outdated
-  maintainers:
-    - edd@debian.org
-  categories:
-    - gnu-r
 - repo: pkgsrc_2026_2
   srcname: security/snow
   binname: snow
@@ -353,58 +418,6 @@
   visiblename: snow
   version: 0.4.3
   origversion: 1:0.4.3-2
-  status: outdated
-  maintainers:
-    - edd@debian.org
-  categories:
-    - gnu-r
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: snow
-  binnames:
-    - r-cran-snow
-  visiblename: snow
-  version: 0.4.4
-  origversion: 1:0.4.4-2
-  status: outdated
-  maintainers:
-    - edd@debian.org
-  categories:
-    - gnu-r
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: snow
-  binnames:
-    - r-cran-snow
-  visiblename: snow
-  version: 0.4.4
-  origversion: 1:0.4.4-2
-  status: outdated
-  maintainers:
-    - edd@debian.org
-  categories:
-    - gnu-r
-- repo: raspbian_stable
-  subrepo: main
-  srcname: snow
-  binnames:
-    - r-cran-snow
-  visiblename: snow
-  version: 0.4.4
-  origversion: 1:0.4.4-2
-  status: outdated
-  maintainers:
-    - edd@debian.org
-  categories:
-    - gnu-r
-- repo: raspbian_testing
-  subrepo: main
-  srcname: snow
-  binnames:
-    - r-cran-snow
-  visiblename: snow
-  version: 0.4.4
-  origversion: 1:0.4.4-2
   status: outdated
   maintainers:
     - edd@debian.org
@@ -532,19 +545,6 @@
     - MIT AND MPL-2.0 AND Unicode-3.0 AND (Unlicense OR MIT) AND Apache-2.0 AND BSD-2-Clause AND Zlib AND (MIT OR Apache-2.0 OR LGPL-2.1-or-later) AND (BSD-3-Clause OR Apache-2.0) AND BSD-3-Clause AND BSL-1.0 AND CC0-1.0 OR MIT-0 OR Apache-2.0 AND ISC AND (Apache-2.0 OR BSL-1.0) AND (MIT OR Apache-2.0 OR Zlib) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND (BSD-2-Clause OR Apache-2.0 OR MIT) AND
   categories:
     - Unspecified
-- repo: ubuntu_14_04
-  subrepo: trusty/universe
-  srcname: snow
-  binnames:
-    - r-cran-snow
-  visiblename: snow
-  version: 0.3.13
-  origversion: 1:0.3.13-1
-  status: outdated
-  maintainers:
-    - edd@debian.org
-  categories:
-    - universe/math
 - repo: ubuntu_16_04
   subrepo: xenial/universe
   srcname: snow

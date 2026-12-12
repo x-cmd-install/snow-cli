@@ -36,7 +36,7 @@ Total: **224,899** lines of code across **781** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,073 · **Forks**: 86 · **Open issues**: 125 · **Contributors**: 23
+- **Stars**: 1,074 · **Forks**: 86 · **Open issues**: 125 · **Contributors**: 23
 
 ## Totals (cumulative)
 
@@ -46,12 +46,12 @@ Total: **224,899** lines of code across **781** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 6 | 0 | 0 | 0 | 1 | 20 |
-| last60d | 2026-10-12 | 20 | 14 | 0 | 15 | 3 | 66 |
-| 90d | 2026-09-12 | 30 | 17 | 0 | 20 | 3 | 105 |
-| last180d | 2026-06-14 | 62 | 33 | 0 | 38 | 4 | 274 |
-| 360d | 2025-12-16 | 100 | 68 | 0 | 84 | 4 | 880 |
-| last720d | 2024-12-21 | 100 | 98 | 0 | 116 | 9 | 1339 |
+| 30d | 2026-11-12 | 6 | 0 | 0 | 0 | 1 | 20 |
+| last60d | 2026-10-13 | 18 | 10 | 0 | 10 | 3 | 66 |
+| 90d | 2026-09-13 | 30 | 17 | 0 | 20 | 3 | 105 |
+| last180d | 2026-06-15 | 62 | 33 | 0 | 38 | 4 | 274 |
+| 360d | 2025-12-17 | 100 | 67 | 0 | 83 | 4 | 880 |
+| last720d | 2024-12-22 | 100 | 98 | 0 | 116 | 9 | 1339 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for snow-cli lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T14:39:38Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:29:01Z._

@@ -14,11 +14,11 @@ x install snow-cli
 
 ## Code insight
 
-Total: **224,899** lines of code across **781** files in the top 5 languages.
+Total: **224,939** lines of code across **781** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 141,241 | 15,863 | 14,761 | 581 |
+| TypeScript | 141,281 | 15,872 | 14,772 | 581 |
 | Tsx | 48,954 | 2,460 | 4,494 | 133 |
 | Json | 21,411 | 0 | 22 | 12 |
 | JavaScript | 6,277 | 315 | 515 | 21 |
@@ -31,8 +31,8 @@ Total: **224,899** lines of code across **781** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.9.20` (2026-11-30)
-- **Last commit**: 2026-11-30
+- **Latest**: `v0.9.21` (2026-12-13)
+- **Last commit**: 2026-12-13
 
 ## Popularity
 
@@ -40,18 +40,18 @@ Total: **224,899** lines of code across **781** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 202 · **Merged PRs**: 98 · **Open PRs**: 0 · **Closed issues**: 116 · **Open issues**: 9 · **Commits**: 1339
+- **Releases**: 203 · **Merged PRs**: 98 · **Open PRs**: 0 · **Closed issues**: 116 · **Open issues**: 9 · **Commits**: 1341
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 6 | 0 | 0 | 0 | 1 | 20 |
-| last60d | 2026-10-13 | 18 | 10 | 0 | 10 | 3 | 66 |
-| 90d | 2026-09-13 | 30 | 17 | 0 | 20 | 3 | 105 |
-| last180d | 2026-06-15 | 62 | 33 | 0 | 38 | 4 | 274 |
-| 360d | 2025-12-17 | 100 | 67 | 0 | 83 | 4 | 880 |
-| last720d | 2024-12-22 | 100 | 98 | 0 | 116 | 9 | 1339 |
+| 30d | 2026-11-13 | 7 | 0 | 0 | 0 | 1 | 14 |
+| last60d | 2026-10-14 | 18 | 10 | 0 | 10 | 3 | 40 |
+| 90d | 2026-09-14 | 31 | 17 | 0 | 20 | 3 | 97 |
+| last180d | 2026-06-16 | 62 | 33 | 0 | 38 | 4 | 265 |
+| 360d | 2025-12-18 | 100 | 67 | 0 | 83 | 4 | 827 |
+| last720d | 2024-12-23 | 100 | 98 | 0 | 116 | 9 | 1341 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for snow-cli lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T14:29:01Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T12:57:25Z._

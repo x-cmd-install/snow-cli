@@ -46,12 +46,12 @@ Total: **224,939** lines of code across **781** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 7 | 0 | 0 | 0 | 0 | 14 |
-| last60d | 2026-10-19 | 13 | 1 | 0 | 1 | 3 | 40 |
-| 90d | 2026-09-19 | 29 | 17 | 0 | 19 | 3 | 97 |
-| last180d | 2026-06-21 | 62 | 33 | 0 | 35 | 4 | 265 |
-| 360d | 2025-12-23 | 100 | 61 | 0 | 81 | 4 | 827 |
-| last720d | 2024-12-28 | 100 | 98 | 0 | 116 | 9 | 1341 |
+| 30d | 2026-11-19 | 6 | 0 | 0 | 0 | 0 | 14 |
+| last60d | 2026-10-20 | 12 | 1 | 0 | 1 | 3 | 40 |
+| 90d | 2026-09-20 | 28 | 17 | 0 | 19 | 3 | 97 |
+| last180d | 2026-06-22 | 62 | 33 | 0 | 34 | 4 | 265 |
+| 360d | 2025-12-24 | 100 | 59 | 0 | 81 | 4 | 827 |
+| last720d | 2024-12-29 | 100 | 98 | 0 | 116 | 9 | 1341 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for snow-cli lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T04:53:39Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T04:45:34Z._

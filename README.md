@@ -46,12 +46,26 @@ Total: **224,939** lines of code across **781** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 4 | 0 | 0 | 0 | 0 | 12 |
-| last60d | 2026-10-22 | 11 | 1 | 0 | 1 | 3 | 39 |
-| 90d | 2026-09-22 | 27 | 17 | 0 | 19 | 3 | 98 |
-| last180d | 2026-06-24 | 60 | 33 | 0 | 32 | 4 | 224 |
-| 360d | 2025-12-26 | 100 | 59 | 0 | 80 | 4 | 799 |
-| last720d | 2024-12-31 | 100 | 98 | 0 | 116 | 9 | 1342 |
+| 30d | 2026-11-22 | 4 | 0 | 0 | 0 | 0 | 12 |
+| last60d | 2026-10-23 | 11 | 1 | 0 | 0 | 3 | 39 |
+| 90d | 2026-09-23 | 27 | 17 | 0 | 19 | 3 | 98 |
+| last180d | 2026-06-25 | 59 | 33 | 0 | 31 | 4 | 224 |
+| 360d | 2025-12-27 | 100 | 59 | 0 | 80 | 4 | 799 |
+| last720d | 2025-01-01 | 100 | 98 | 0 | 116 | 9 | 1342 |
+
+## Distribution status
+
+Reported by **54** distros on [repology.org](https://repology.org/project/snow-cli). **13** are ✅ on the latest upstream release, **40** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.4.4` | ⚠️ outdated |
+| Debian 14 | `0.4.4` | ⚠️ outdated |
+| Debian 13 | `0.4.4` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.4.4` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.4.4` | ⚠️ outdated |
+| Homebrew | `20130616` | ✅ latest |
+| Nix unstable | `20130616` | ✅ latest |
 
 ## Improve this data
 
@@ -62,4 +76,4 @@ Install metadata for snow-cli lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:00:12Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:19:07Z._

@@ -36,36 +36,22 @@ Total: **224,939** lines of code across **781** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,041 · **Forks**: 87 · **Open issues**: 125 · **Contributors**: 23
+- **Stars**: 1,042 · **Forks**: 87 · **Open issues**: 126 · **Contributors**: 23
 
 ## Totals (cumulative)
 
-- **Releases**: 203 · **Merged PRs**: 98 · **Open PRs**: 0 · **Closed issues**: 116 · **Open issues**: 9 · **Commits**: 1342
+- **Releases**: 203 · **Merged PRs**: 98 · **Open PRs**: 0 · **Closed issues**: 116 · **Open issues**: 10 · **Commits**: 1342
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 4 | 0 | 0 | 0 | 0 | 12 |
-| last60d | 2026-10-23 | 11 | 1 | 0 | 0 | 3 | 39 |
-| 90d | 2026-09-23 | 27 | 17 | 0 | 19 | 3 | 98 |
-| last180d | 2026-06-25 | 59 | 33 | 0 | 31 | 4 | 224 |
-| 360d | 2025-12-27 | 100 | 59 | 0 | 80 | 4 | 799 |
-| last720d | 2025-01-01 | 100 | 98 | 0 | 116 | 9 | 1342 |
-
-## Distribution status
-
-Reported by **54** distros on [repology.org](https://repology.org/project/snow-cli). **13** are ✅ on the latest upstream release, **40** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.4.4` | ⚠️ outdated |
-| Debian 14 | `0.4.4` | ⚠️ outdated |
-| Debian 13 | `0.4.4` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.4.4` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.4.4` | ⚠️ outdated |
-| Homebrew | `20130616` | ✅ latest |
-| Nix unstable | `20130616` | ✅ latest |
+| 30d | 2026-11-23 | 4 | 0 | 0 | 0 | 1 | 12 |
+| last60d | 2026-10-24 | 10 | 1 | 0 | 0 | 4 | 39 |
+| 90d | 2026-09-24 | 27 | 17 | 0 | 19 | 4 | 98 |
+| last180d | 2026-06-26 | 58 | 33 | 0 | 29 | 5 | 224 |
+| 360d | 2025-12-28 | 100 | 59 | 0 | 80 | 5 | 799 |
+| last720d | 2025-01-02 | 100 | 98 | 0 | 116 | 10 | 1342 |
 
 ## Improve this data
 
@@ -76,4 +62,4 @@ Install metadata for snow-cli lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:19:07Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:39:55Z._

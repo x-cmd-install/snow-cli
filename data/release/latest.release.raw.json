@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/MayDay-wpf/snow-cli/releases/480154293",
-  "assets_url": "https://api.github.com/repos/MayDay-wpf/snow-cli/releases/480154293/assets",
-  "upload_url": "https://uploads.github.com/repos/MayDay-wpf/snow-cli/releases/480154293/assets{?name,label}",
-  "html_url": "https://github.com/MayDay-wpf/snow-cli/releases/tag/v0.9.21",
-  "id": 480154293,
+  "url": "https://api.github.com/repos/MayDay-wpf/snow-cli/releases/500239120",
+  "assets_url": "https://api.github.com/repos/MayDay-wpf/snow-cli/releases/500239120/assets",
+  "upload_url": "https://uploads.github.com/repos/MayDay-wpf/snow-cli/releases/500239120/assets{?name,label}",
+  "html_url": "https://github.com/MayDay-wpf/snow-cli/releases/tag/v0.9.22",
+  "id": 500239120,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,20 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOPfAcG84cnpK1",
-  "tag_name": "v0.9.21",
+  "node_id": "RE_kwDOPfAcG84d0QsQ",
+  "tag_name": "v0.9.22",
   "target_commitish": "main",
-  "name": "Release v0.9.21",
+  "name": "Release v0.9.22",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-13T06:30:10Z",
-  "updated_at": "2026-12-13T06:33:57Z",
-  "published_at": "2026-12-13T06:33:57Z",
+  "created_at": "2026-12-28T01:59:44Z",
+  "updated_at": "2026-12-28T02:04:23Z",
+  "published_at": "2026-12-28T02:04:23Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/MayDay-wpf/snow-cli/tarball/v0.9.21",
-  "zipball_url": "https://api.github.com/repos/MayDay-wpf/snow-cli/zipball/v0.9.21",
-  "body": "## Snow CLI v0.9.21\n\n### What's New\n\n- Add default User-Agent support to fetch requests, ensuring custom request headers take precedence\n\n### Installation\n```bash\nnpm install -g snow-ai\n```\n\n### Usage\n```bash\nsnow\n```\n### Update\n```bash\nsnow --update\n```\n"
+  "tarball_url": "https://api.github.com/repos/MayDay-wpf/snow-cli/tarball/v0.9.22",
+  "zipball_url": "https://api.github.com/repos/MayDay-wpf/snow-cli/zipball/v0.9.22",
+  "body": "## Snow CLI v0.9.22\n\n### What's New\n\n-  honor NO_PROXY in shouldBypassProxy\n\n### Installation\n```bash\nnpm install -g snow-ai\n```\n\n### Usage\n```bash\nsnow\n```\n### Update\n```bash\nsnow --update\n```\n"
 }

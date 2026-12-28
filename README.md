@@ -31,8 +31,8 @@ Total: **225,110** lines of code across **782** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.9.21` (2026-12-13)
-- **Last commit**: 2026-12-23
+- **Latest**: `v0.9.22` (2026-12-28)
+- **Last commit**: 2026-12-28
 
 ## Popularity
 
@@ -40,18 +40,18 @@ Total: **225,110** lines of code across **782** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 203 · **Merged PRs**: 98 · **Open PRs**: 0 · **Closed issues**: 116 · **Open issues**: 10 · **Commits**: 1343
+- **Releases**: 204 · **Merged PRs**: 98 · **Open PRs**: 0 · **Closed issues**: 116 · **Open issues**: 10 · **Commits**: 1344
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 3 | 0 | 0 | 0 | 1 | 4 |
-| last60d | 2026-10-28 | 10 | 1 | 0 | 0 | 4 | 29 |
-| 90d | 2026-09-28 | 27 | 17 | 0 | 19 | 4 | 95 |
-| last180d | 2026-06-30 | 55 | 33 | 0 | 28 | 4 | 210 |
-| 360d | 2026-01-01 | 100 | 57 | 0 | 80 | 5 | 777 |
-| last720d | 2025-01-06 | 100 | 98 | 0 | 116 | 10 | 1343 |
+| 30d | 2026-11-28 | 3 | 0 | 0 | 0 | 1 | 5 |
+| last60d | 2026-10-29 | 11 | 1 | 0 | 0 | 4 | 30 |
+| 90d | 2026-09-29 | 28 | 17 | 0 | 19 | 4 | 96 |
+| last180d | 2026-07-01 | 55 | 33 | 0 | 28 | 4 | 211 |
+| 360d | 2026-01-02 | 100 | 57 | 0 | 79 | 5 | 778 |
+| last720d | 2025-01-07 | 100 | 98 | 0 | 116 | 10 | 1344 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for snow-cli lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:16:35Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T05:47:17Z._
